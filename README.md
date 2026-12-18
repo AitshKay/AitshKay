@@ -1,14 +1,14 @@
-![ThinkRushd: the operating record, installed one department at a time](assets/hero.png)
+![ThinkRushd: the operating record, installed one department at a time](assets/hero-banner.png)
 
 We install an operating record into an owner-led firm, one department at a time, so the owner stops being the only person who knows how it runs.
 
 **What we build.** The AI Brain: an agent you talk to, a dashboard the team reads, and the pieces a department actually runs on. Ledger, checklist, board, capacity, intake, reports.
 
-![One department at a time](assets/install.png)
+![One department at a time](assets/install-banner.png)
 
 Operations first, then marketing, sales, accounting, in the order the business feels the pain. Six weeks a department, one working session a week while it goes in.
 
-![The record stays](assets/record.png)
+![The record stays](assets/record-banner.png)
 
 A person confirms anything that matters before it lands. The system does not invent a fact to fill a gap. Each client's record stays inside its own boundary.
 
