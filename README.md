@@ -1,6 +1,6 @@
 # Hussein Khaled
 
-**ThinkRushd.** We install an operating record into an owner-led firm, one department at a time, so the owner stops being the only person who knows how it runs.
+**[ThinkRushd](https://thinkrushd.com).** We install an operating record into an owner-led firm, one department at a time, so the owner stops being the only person who knows how it runs.
 
 ## The problem we work on
 
@@ -26,6 +26,6 @@ The product runs on client records, so most of the repositories here are private
 
 ## Where to find us
 
-- thinkrushd.com
-- linkedin.com/in/aitsh
-- hussein.khaled@thinkrushd.com
+- [thinkrushd.com](https://thinkrushd.com)
+- [linkedin.com/in/aitsh](https://linkedin.com/in/aitsh)
+- [hussein.khaled@thinkrushd.com](mailto:hussein.khaled@thinkrushd.com)
